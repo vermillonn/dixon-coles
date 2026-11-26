@@ -1,11 +1,17 @@
 {
   "xi_h1": 0.004,
   "xi_h2": 0.004,
-  "xi_ft": 0.0005,
+  "xi_ft": 0.0,
   "prior_sd": 0.1,
   "state_effects": false,
   "use_rho": false,
-  "newcomer_prior": true,
+  "newcomer_prior": false,
+  "market": {
+    "prefix": "Avg",
+    "method": "power",
+    "fit_rho": true
+  },
+  "primary": "market",
   "stacker": {
     "features": [
       "p_halves",
@@ -13,9 +19,9 @@
     ],
     "l2": 2.0,
     "coef": [
-      -0.652024304185612,
-      -0.2963278922125019,
-      1.080638046402267
+      -0.43839120159684447,
+      -0.1644709862003098,
+      1.069313105295631
     ]
   },
   "stacker_market": {
@@ -24,8 +30,8 @@
     ],
     "l2": 2.0,
     "coef": [
-      -0.1862594408352372,
-      0.9604723296218853
+      -0.14460574717591332,
+      1.014349222036579
     ]
   },
   "validation_season": "2223",
