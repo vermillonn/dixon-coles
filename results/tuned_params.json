@@ -1,0 +1,37 @@
+{
+  "xi_h1": 0.004,
+  "xi_h2": 0.004,
+  "xi_ft": 0.0005,
+  "prior_sd": 0.1,
+  "state_effects": false,
+  "use_rho": false,
+  "newcomer_prior": true,
+  "stacker": {
+    "features": [
+      "p_halves",
+      "p_mkt"
+    ],
+    "l2": 2.0,
+    "coef": [
+      -0.652024304185612,
+      -0.2963278922125019,
+      1.080638046402267
+    ]
+  },
+  "stacker_market": {
+    "features": [
+      "p_mkt"
+    ],
+    "l2": 2.0,
+    "coef": [
+      -0.1862594408352372,
+      0.9604723296218853
+    ]
+  },
+  "validation_season": "2223",
+  "test_seasons": [
+    "2324",
+    "2425",
+    "2526"
+  ]
+}
